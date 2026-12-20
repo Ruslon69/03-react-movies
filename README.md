@@ -1,44 +1,52 @@
-# Movie Search — шаблон домашнього завдання 3
+# Movie Search
 
-Шаблон для домашнього завдання 3 курсу React v4: пошук фільмів через TMDB.
+![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
 
-## Що вже є в шаблоні
+A movie search application built as individual coursework in the GoIT React.js + Next.js 5.0 course. Search TMDB and open a movie to view its overview, release date and rating.
 
-- проєкт на Vite: React, TypeScript, React Compiler, ESLint;
-- встановлені `modern-normalize`, `clsx`, `lucide-react` і `sonner`; у `src/main.tsx` підключено `modern-normalize` і глобальні стилі `src/index.css`;
-- налаштовано аліас `@/` для папки `src`: імпорти з інших папок пиши через `@/` (`import type { Movie } from "@/types/movie"`), а файли з тієї ж папки — відносним шляхом `./`;
-- компонент `App` у `src/components/App/App.tsx`;
-- готові стилі всіх компонентів у файлах `.module.css` у папках `src/components`;
-- файл `.env.example`; `.env` уже додано в `.gitignore`.
+**[Live demo](https://03-react-movies-liart-beta.vercel.app/)** · **[Source code](https://github.com/Ruslon69/03-react-movies)**
 
-Стилі писати не треба. Файли компонентів `.tsx`, сервіс запитів, типи і `src/vite-env.d.ts` ти створюєш сам.
+## Features
 
-## Як почати
+- Search by movie title, with validation for empty queries.
+- Display movie posters and a fallback for missing images.
+- Show loading, request error and no-results feedback.
+- Open movie details in a portal modal; close it with Escape, the close button or the backdrop.
+- Prevent an older search response from replacing newer results.
 
-1. Натисни **Use this template** → **Create a new repository** і створи репозиторій `03-react-movies` у своєму акаунті.
-2. Склонуй свій репозиторій і встанови залежності:
+## Technologies
 
-   ```bash
-   npm install
-   ```
+React, TypeScript, Vite, CSS Modules, native Fetch API, TMDB REST API and Sonner notifications.
 
-3. Скопіюй `.env.example` у `.env` і впиши свій токен TMDB:
+## Coursework contribution
 
-   ```bash
-   VITE_TMDB_TOKEN=твій_токен
-   ```
+Implemented typed components, the search service, state management, conditional feedback and modal interactions using the GoIT starter and its supplied component styles. This is an educational project developed with AI assistance, rather than a commercial product.
 
-4. Запусти проєкт:
+## Run locally
 
-   ```bash
-   npm run dev
-   ```
+```bash
+npm ci
+cp .env.example .env.local
+```
 
-## Перевірка перед здачею
+Set `VITE_TMDB_TOKEN` in `.env.local` to your own TMDB API read access token, then run:
+
+```bash
+npm run dev
+```
+
+Vite includes `VITE_` variables in the browser bundle. Use a token intended for client-side TMDB access; never put server secrets in these variables. Environment files are ignored by Git.
+
+## Checks and production build
 
 ```bash
 npm run lint
 npm run build
+npm run preview
 ```
 
-Обидві команди мають виконатися без помилок.
+The production build is generated in `dist/`. The public demo is hosted on Vercel.
+
+## Credits
+
+The starter structure and component styles are supplied by GoIT. Movie information and images are supplied by [TMDB](https://www.themoviedb.org/). This product uses the TMDB API but is not endorsed or certified by TMDB.
