@@ -20,7 +20,7 @@ React, TypeScript, Vite, CSS Modules, native Fetch API, TMDB REST API and Sonner
 
 ## Coursework contribution
 
-Implemented typed components, the search service, state management, conditional feedback and modal interactions using the GoIT starter and its supplied component styles. This is an educational project developed with AI assistance, rather than a commercial product.
+Implemented typed components, the search service, state management, conditional feedback and modal interactions using the GoIT starter and its supplied component styles. This is an educational project.
 
 ## Run locally
 
